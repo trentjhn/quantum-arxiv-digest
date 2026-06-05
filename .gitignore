@@ -1,0 +1,22 @@
+.env
+.env.*
+!.env.example
+.DS_Store
+.sessions/
+__pycache__/
+*.pyc
+.idea/
+.vscode/
+*.pem
+*.key
+id_rsa*
+papers/
+.seen-cache.json
+venv/
+.venv/
+
+# Build/planning scaffolding — kept locally, not part of the shipped tool
+.claude/
+docs/
+SOUL.md
+CLAUDE.md

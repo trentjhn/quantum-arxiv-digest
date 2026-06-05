@@ -1,0 +1,4 @@
+requests          # arxiv API calls
+defusedxml         # safe XML parsing of the arxiv feed (http endpoint)
+anthropic          # OPTIONAL at runtime — only imported if an API key is present
+pytest             # tests
